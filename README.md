@@ -5,6 +5,18 @@
 ### Backend
 1. `cd backend`
 2. `cp .env.example .env` and edit `.env` (set `MONGO_URI`, `JWT_SECRET`)
+
+## `.env`:
+ # use local mongoDB(installed locally)  - `MONGO_URI=mongodb://127.0.0.1:27017/assignmentdb
+
+ # OR use MongoDB Atlas (cloud)
+           - `MONGO_URI=mongodb+srv://SivaSankarTibirisetti:Sivasankar%40%232003@my-cluster.rwix1il.mongodb.net/assignmentdb?retryWrites=true&w=majority` 
+     
+    JWT_SECRET=supersecret123
+    PORT=5001
+        
+
+
 3. `npm install`
 4. `npm run dev` or `npm start`
 
